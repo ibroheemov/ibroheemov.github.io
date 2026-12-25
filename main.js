@@ -8,7 +8,9 @@
   tick();
   setInterval(tick, 10000);
 
-  // Phones: swipe a screen or use the buttons under it. A pair shows two apps at the same step.
+  // Phones: screens change by themselves while visible. Swiping or the buttons under them also work,
+  // and hold the automatic change for a while. A pair shows two apps at the same step.
+  const EVERY = 4000, HOLD = 10000;
   for (const demo of document.querySelectorAll('.demo')) {
     const app = demo.dataset.app;
     const title = demo.closest('article').querySelector('h3').textContent;
@@ -23,6 +25,9 @@
     const tabs = [...demo.querySelectorAll('button')];
     let step = 0;
     let lead = null; // the phone being swiped; the other one follows it
+    let next = Infinity; // when the next automatic change is due
+    let visible = false;
+    const wait = ms => { next = Date.now() + ms; };
     const show = (i, except) => {
       step = i;
       tabs.forEach((t, n) => t.setAttribute('aria-pressed', n === i));
@@ -30,12 +35,25 @@
     };
     for (const view of views) {
       for (const type of ['pointerdown', 'touchstart', 'wheel', 'keydown'])
-        view.addEventListener(type, () => { lead = view; }, { passive: true });
+        view.addEventListener(type, e => {
+          lead = view;
+          if (type !== 'wheel' || Math.abs(e.deltaX) > Math.abs(e.deltaY)) wait(HOLD / 2);
+        }, { passive: true });
       view.addEventListener('scroll', () => {
         const now = Math.round(view.scrollLeft / view.clientWidth);
-        if (view === lead && now !== step) show(now, view);
+        if (view === lead && now !== step) { show(now, view); wait(HOLD); }
       }, { passive: true });
     }
-    tabs.forEach((t, i) => t.addEventListener('click', () => { lead = null; show(i); }));
+    tabs.forEach((t, i) => t.addEventListener('click', () => { lead = null; show(i); wait(HOLD); }));
+    new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting && !visible) wait(EVERY);
+      visible = entry.isIntersecting;
+    }, { threshold: 0.4 }).observe(demo.querySelector('.phones'));
+    setInterval(() => {
+      if (!visible || document.hidden || still.matches || Date.now() < next || demo.querySelector(':focus-visible')) return;
+      lead = null;
+      show((step + 1) % steps.length);
+      wait(EVERY);
+    }, 250);
   }
 }

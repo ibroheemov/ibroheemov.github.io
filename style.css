@@ -73,7 +73,7 @@ h1 span{display:block}
 .opket img[src*="icon-"]{box-shadow:0 0 0 6px #000,0 14px 28px -8px rgba(0,0,0,.45);margin-left:6px}
 .opket .phone{border-radius:38px;padding:7px}
 .opket .view{border-radius:31px}
-.tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-top:20px}
+.tabs{position:relative;z-index:1;display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-top:20px}
 .tabs button{font:600 15px/1 Archivo,Arial,sans-serif;min-height:44px;padding:0 15px;border:0;border-radius:99px;background:none;color:inherit;cursor:pointer}
 .tabs button[aria-pressed=true]{background:var(--ink);color:var(--field)}
 
