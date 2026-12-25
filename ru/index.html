@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shohjahon Ibrohimov</title>
+<meta name="description" content="Shohjahon Ibrohimov, мобильный разработчик: Flutter, Swift и Kotlin. Приложения Stillio, OPKET, Curious Caterpillars и Task24.">
+<meta name="theme-color" content="#0f0f0f">
+<link rel="canonical" href="https://ibroheemov.github.io/ru/">
+<link rel="alternate" hreflang="en" href="https://ibroheemov.github.io/">
+<link rel="alternate" hreflang="ru" href="https://ibroheemov.github.io/ru/">
+<link rel="alternate" hreflang="uz" href="https://ibroheemov.github.io/uz/">
+<link rel="alternate" hreflang="x-default" href="https://ibroheemov.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ibroheemov.github.io/ru/">
+<meta property="og:title" content="Shohjahon Ibrohimov, мобильный разработчик">
+<meta property="og:description" content="Мобильные приложения на Flutter, Swift и Kotlin.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Roboto+Flex:wdth,wght@100..125,400..800&display=swap">
+<link rel="stylesheet" href="../style.css?v=6">
+</head>
+<body id="top">
+
+<header class="wrap bar">
+  <a class="mark" href="#top">Shohjahon</a>
+  <p class="where"><span>Ташкент, Узбекистан</span><br><time id="clock">UTC+5</time></p>
+  <nav aria-label="Основное меню">
+    <a href="#work">Работы</a>
+    <a href="#skills">Навыки</a>
+    <a href="#experience">Опыт</a>
+  </nav>
+  <div class="langs" role="group" aria-label="Язык">
+    <a href=".././" hreflang="en" data-lang="en" aria-label="English">EN</a>
+    <a href="../ru/" hreflang="ru" data-lang="ru" aria-current="true" aria-label="Русский">RU</a>
+    <a href="../uz/" hreflang="uz" data-lang="uz" aria-label="O‘zbekcha">UZ</a>
+  </div>
+  <a class="pill" href="#contact">Связаться</a>
+</header>
+
+<main>
+<section class="wrap hero">
+  <h1><span>Shohjahon</span> <span>.dev</span></h1>
+  <div class="intro">
+    <h2>Мобильный разработчик: Flutter, Swift и Kotlin</h2>
+    <p>Делаю приложения для iPhone и Android: от первого экрана до публикации в магазине, а если нужно, то и бэкенд.</p>
+    <a class="pill solid resume" href="../Shohjahon-Ibrohimov-Resume.pdf" download>Скачать резюме (EN)</a>
+  </div>
+</section>
+
+<section class="wrap stage" aria-label="Крупные планы моих приложений">
+  <a class="tile t-opket" href="#opket">
+    <img src="../img/opket-closeup.webp" alt="Карта, на которой такси едет к пассажиру">
+    <b>OPKET</b>
+  </a>
+  <a class="tile t-stillio" href="#stillio">
+    <img src="../img/stillio-closeup.webp" alt="Таймер концентрации, 24:57">
+    <b>Stillio</b>
+  </a>
+  <a class="tile t-task24" href="#task24">
+    <img src="../img/task24-home.webp" alt="Цветные карточки проектов">
+    <b>Task24</b>
+  </a>
+  <a class="tile t-curious" href="#curious">
+    <img src="../img/curious-welcome.webp" alt="Мультяшная гусеница в очках и халате">
+    <b>Curious Caterpillars</b>
+  </a>
+</section>
+
+<section class="wrap" id="work">
+  <h2 class="big">Работы</h2>
+
+  <article class="app stillio" id="stillio">
+    <div class="copy">
+      <img class="icon" src="../img/icon-stillio.webp" alt="" width="72" height="72">
+      <h3>Stillio</h3>
+      <p class="lead">Приложение для концентрации: блокирует приложения, категории и сайты, которые отвлекают.</p>
+      <p>Написано на SwiftUI с использованием Screen Time API от Apple. Блокировка включается и выключается по расписанию, даже если приложение закрыто, а данные не покидают телефон. Версия для Android на Kotlin и Jetpack Compose в разработке.</p>
+      <dl>
+        <div><dt>Платформа</dt><dd>iPhone, iOS 17+</dd></div>
+        <div><dt>Статус</dt><dd>В App Store</dd></div>
+        <div><dt>Технологии</dt><dd>SwiftUI, Family Controls, WidgetKit, ActivityKit, StoreKit&nbsp;2</dd></div>
+        <div><dt>Языки</dt><dd>14</dd></div>
+      </dl>
+      <p class="links"><a class="pill solid" href="https://apps.apple.com/us/app/stillio-focus-app-blocker/id6836328182">Открыть в App Store</a></p>
+    </div>
+    <div class="demo" data-app="stillio" data-screens="home:Главная,block:Блок,session:Сеанс,stats:Статистика"></div>
+  </article>
+
+  <article class="app opket" id="opket">
+    <div class="copy">
+      <img class="icon" src="../img/icon-opket.webp" alt="" width="72" height="72">
+      <h3>OPKET</h3>
+      <p class="lead">Приложение такси. Пассажир заказывает в одно касание, водитель принимает заказ, и оба следят за поездкой в реальном времени.</p>
+      <p>Два приложения на Flutter, для пассажира и для водителя, синхронизируются через сокеты. Машина движется на карте пассажира, а таксометр водителя передаёт стоимость на оба телефона. Бэкенд и админ-панель тоже моя работа.</p>
+      <dl>
+        <div><dt>Платформа</dt><dd>Android</dd></div>
+        <div><dt>Статус</dt><dd>В Google Play, более 1000 скачиваний</dd></div>
+        <div><dt>Технологии</dt><dd>Flutter, BLoC, Google Maps, Socket.IO, Firebase Messaging</dd></div>
+        <div><dt>Рынок</dt><dd>Узбекистан</dd></div>
+      </dl>
+      <p class="links"><a class="pill solid" href="https://play.google.com/store/apps/details?id=com.saabiqoon.tasbeeh">Открыть в Google Play</a> <a class="pill" href="https://github.com/ibroheemov/opket-flutter-passenger">Исходный код</a></p>
+    </div>
+    <div class="demo" data-app="opket" data-pair="Пассажир,Водитель" data-screens="home+driver-home:Готовы,search+driver-offer:Заказ,arriving+driver-route:Подача,done+driver-meter:Финиш"></div>
+  </article>
+
+  <article class="app curious" id="curious">
+    <div class="copy">
+      <img class="icon" src="../img/icon-curious.webp" alt="" width="72" height="72">
+      <h3>Curious Caterpillars</h3>
+      <p class="lead">Обучающее приложение: дети задают ИИ-персонажу любые вопросы и получают ответы для своего возраста.</p>
+      <p>Заказной проект для HuntedHive из Австралии, моя роль: Flutter-разработчик. Дети пишут персонажу или говорят с ним голосом и возвращаются к прошлым чатам, а родители настраивают подсказки и безопасность.</p>
+      <dl>
+        <div><dt>Платформа</dt><dd>iPhone и iPad, iOS 13+</dd></div>
+        <div><dt>Статус</dt><dd>В App Store</dd></div>
+        <div><dt>Технологии</dt><dd>Flutter, ИИ-чат, голосовой чат, озвучивание текста</dd></div>
+        <div><dt>Клиент</dt><dd>Hunted Hive Pty Ltd</dd></div>
+      </dl>
+      <p class="links"><a class="pill solid" href="https://apps.apple.com/us/app/curious-caterpillars/id1667957012">Открыть в App Store</a></p>
+    </div>
+    <div class="demo" data-app="curious" data-screens="welcome:Начало,ask:Вопрос,answer:Ответ"></div>
+  </article>
+
+  <article class="app task24" id="task24">
+    <div class="copy">
+      <img class="icon" src="../img/icon-task24.webp" alt="" width="72" height="72">
+      <h3>Task24</h3>
+      <p class="lead">Спокойный и яркий планировщик дня, который превращает дела в стопку карточек.</p>
+      <p>Нативное приложение для Mac и iPhone с таймером концентрации, привычками и быстрым вводом из любого места на Mac. Списки синхронизируются через ваш iCloud, поэтому создавать аккаунт не нужно.</p>
+      <dl>
+        <div><dt>Платформа</dt><dd>iPhone и Mac</dd></div>
+        <div><dt>Статус</dt><dd>Скоро выйдет</dd></div>
+        <div><dt>Технологии</dt><dd>Swift, синхронизация iCloud, виджеты, Siri и Команды</dd></div>
+        <div><dt>Цена</dt><dd>Разовая покупка, без подписки</dd></div>
+      </dl>
+      <p class="links"><a class="pill solid" href="https://task24.app">Перейти на task24.app</a></p>
+    </div>
+    <div class="demo" data-app="task24" data-screens="home:Главная,today:Сегодня,project:Проект,upcoming:Планы"></div>
+  </article>
+</section>
+
+<section class="wrap" id="skills">
+  <h2 class="big">Навыки</h2>
+  <div class="skills">
+    <div><h3>Flutter</h3><p>Один код для iPhone и Android, когда обе версии нужны быстро.</p><p class="kit">Dart, BLoC, GetIt, Dio, Google Maps, Socket.IO, Firebase</p></div>
+    <div><h3>Swift</h3><p>Нативные приложения для iPhone и Mac, которые используют возможности системы.</p><p class="kit">SwiftUI, WidgetKit, Live Activities, App Intents, Screen Time, StoreKit&nbsp;2</p></div>
+    <div><h3>Kotlin</h3><p>Нативный Android с современным декларативным интерфейсом.</p><p class="kit">Jetpack Compose, Material 3, Coroutines, Room, DataStore, Navigation</p></div>
+  </div>
+  <p class="also">Серверную часть тоже пишу: Node.js, TypeScript, NestJS, PostgreSQL и Docker, а для админ-панелей React.</p>
+</section>
+
+<section class="wrap" id="experience">
+  <h2 class="big">Опыт</h2>
+  <ol class="jobs">
+    <li><span class="when">с 2025 года</span><div><h3>Разработчик-фрилансер</h3><p>Удалённо</p></div><p>Мобильные и веб-приложения для клиентов: с нуля до запуска.</p></li>
+    <li><span class="when">2024–2025</span><div><h3>Flutter-разработчик</h3><p>HuntedHive, Австралия</p></div><p>Работа над <a href="https://apps.apple.com/us/app/curious-caterpillars/id1667957012">Curious Caterpillars</a> в международной команде, на английском языке.</p></li>
+    <li><span class="when">2023–2025</span><div><h3>Full-stack разработчик</h3><p>Progress Solution Technologies, Ташкент</p></div><p>Мобильная, веб- и серверная части учебной платформы <a href="https://profiuniversity.uz">Profi University</a>.</p></li>
+    <li><span class="when">2022–2023</span><div><h3>Frontend-разработчик</h3><p>Sugurtabozor.uz, Ташкент</p></div><p>Фронтенд стартапа, маркетплейса страховых услуг.</p></li>
+    <li><span class="when">2026</span><div><h3>Бакалавр, бизнес-информационные системы</h3><p>Международный Вестминстерский университет в Ташкенте</p></div><p>Английский на уровне C1, узбекский родной.</p></li>
+  </ol>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2 class="big">Нужно приложение?</h2>
+    <p class="lead">Расскажите, что оно должно делать и для кого. Быстрее всего я отвечаю в Telegram.</p>
+    <p class="links"><a class="pill solid" href="https://t.me/ibroheemov">Telegram @ibroheemov</a> <a class="pill" href="../Shohjahon-Ibrohimov-Resume.pdf" download>Скачать резюме (EN)</a> <a class="pill" href="https://github.com/ibroheemov">GitHub</a> <a class="pill" href="https://apps.apple.com/us/developer/shohjahon-ibrohimov/id1881381230">Страница в App Store</a></p>
+    <p class="end"><span>© 2026 Shohjahon Ibrohimov</span><a href="#top">Наверх</a></p>
+  </div>
+</footer>
+
+<script src="../main.js?v=6"></script>
+</body>
+</html>
