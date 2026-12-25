@@ -68,4 +68,10 @@
       wait(EVERY);
     }, 250);
   }
+
+  // Opened with a section link (/ru/#skills): go there once everything has its final size
+  addEventListener('load', () => {
+    const target = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+    if (target) target.scrollIntoView({ behavior: 'instant' });
+  });
 }
