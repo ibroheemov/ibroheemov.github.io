@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body id="top">
 
@@ -40,23 +40,29 @@
   </div>
 </section>
 
-<section class="wrap stage" aria-label="Screens from my apps">
-  <svg class="seal" viewBox="0 0 240 240" role="img" aria-label="Flutter, Swift, Kotlin">
-    <defs><path id="ring" d="M120 120m-86 0a86 86 0 1 1 172 0a86 86 0 1 1-172 0"/></defs>
-    <circle cx="120" cy="120" r="120" fill="#262626"/>
-    <circle cx="120" cy="120" r="111" fill="none" stroke="#fff" stroke-width="3"/>
-    <circle cx="120" cy="120" r="66" fill="#0f0f0f" stroke="#fff" stroke-width="3"/>
-    <g class="turn"><text fill="#fff" font-size="25" font-weight="700"><textPath href="#ring" textLength="532">Flutter ✦ Swift ✦ Kotlin ✦ </textPath></text></g>
-    <rect x="98" y="80" width="44" height="80" rx="11" fill="#fff"/><rect x="112" y="87" width="16" height="5" rx="2.5" fill="#0f0f0f"/>
-    <path d="M112 113l-7 8 7 8M128 113l7 8-7 8" fill="none" stroke="#0f0f0f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  </svg>
-  <div class="strip"><div class="reel" id="reel" aria-hidden="true"></div></div>
+<section class="wrap stage" aria-label="Close-ups from my apps">
+  <a class="tile t-opket" href="#opket">
+    <img src="img/opket-closeup.webp" alt="Map with a taxi driving to the passenger">
+    <b>OPKET</b>
+  </a>
+  <a class="tile t-stillio" href="#stillio">
+    <img src="img/stillio-closeup.webp" alt="Focus timer at 24:57">
+    <b>Stillio</b>
+  </a>
+  <a class="tile t-task24" href="#task24">
+    <img src="img/task24-home.webp" alt="Coloured project cards">
+    <b>Task24</b>
+  </a>
+  <a class="tile t-curious" href="#curious">
+    <img src="img/curious-welcome.webp" alt="Cartoon caterpillar in glasses and a lab coat">
+    <b>Curious Caterpillars</b>
+  </a>
 </section>
 
 <section class="wrap" id="work">
   <h2 class="big">Work</h2>
 
-  <article class="app stillio">
+  <article class="app stillio" id="stillio">
     <div class="copy">
       <img class="icon" src="img/icon-stillio.webp" alt="" width="72" height="72">
       <h3>Stillio</h3>
@@ -73,7 +79,7 @@
     <div class="demo" data-app="stillio" data-screens="home:Home,block:Block,session:Session,stats:Statistics"></div>
   </article>
 
-  <article class="app opket">
+  <article class="app opket" id="opket">
     <div class="copy">
       <img class="icon" src="img/icon-opket.webp" alt="" width="72" height="72">
       <h3>OPKET</h3>
@@ -90,7 +96,7 @@
     <div class="demo" data-app="opket" data-pair="Passenger,Driver" data-screens="home+driver-home:Ready,search+driver-offer:Order,arriving+driver-route:Pickup,done+driver-meter:Finish"></div>
   </article>
 
-  <article class="app curious">
+  <article class="app curious" id="curious">
     <div class="copy">
       <img class="icon" src="img/icon-curious.webp" alt="" width="72" height="72">
       <h3>Curious Caterpillars</h3>
@@ -107,7 +113,7 @@
     <div class="demo" data-app="curious" data-screens="welcome:Welcome,ask:Ask,answer:Answer"></div>
   </article>
 
-  <article class="app task24">
+  <article class="app task24" id="task24">
     <div class="copy">
       <img class="icon" src="img/icon-task24.webp" alt="" width="72" height="72">
       <h3>Task24</h3>
@@ -156,6 +162,6 @@
   </div>
 </footer>
 
-<script src="main.js"></script>
+<script src="main.js?v=4"></script>
 </body>
 </html>

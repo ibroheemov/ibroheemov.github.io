@@ -8,17 +8,6 @@
   tick();
   setInterval(tick, 10000);
 
-  // Tilted reel: one colour field per app, repeated once so the loop has no seam
-  const reel = [
-    ['stillio-home', 'stillio-session', 'stillio-stats'],
-    ['opket-home', 'opket-arriving', 'opket-done'],
-    ['curious-welcome', 'curious-answer', 'curious-ask'],
-    ['task24-home', 'task24-today', 'task24-project'],
-  ];
-  const set = reel.map((names, i) =>
-    `<figure class="f${i}">${names.map(n => `<img src="img/${n}.webp" alt="" width="600" height="1304">`).join('')}</figure>`).join('');
-  document.getElementById('reel').innerHTML = `<div class="set">${set}</div><div class="set">${set}</div>`;
-
   // Phones: swipe a screen or use the buttons under it. A pair shows two apps at the same step.
   for (const demo of document.querySelectorAll('.demo')) {
     const app = demo.dataset.app;
